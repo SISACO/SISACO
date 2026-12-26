@@ -9,5 +9,11 @@
 <a href="https://youtube.com/@SISACO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-youtube-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/social-youtube-light.svg"><img src="assets/social-youtube-dark.svg" alt="YouTube" width="19%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats-dark.svg" alt="GitHub stats: commits, languages, activity, streak, pull requests and stars" width="100%"></picture>
-
+<a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
+  <picture>
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=sisaco&color=e4271d&theme=dark&mode=levels&preset=none&animate=true&emptyColor=filled" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=sisaco&color=e4271d&theme=light&mode=levels&preset=none&animate=true&emptyColor=filled" media="(prefers-color-scheme: light)" />
+    <img src="https://gitcolors.vercel.app/api/svg?username=sisaco&color=e4271d&theme=light&mode=levels&preset=none&animate=true&emptyColor=filled" width="846" height="132" style="height:auto" />
+  </picture>
+</a>
 </div>
