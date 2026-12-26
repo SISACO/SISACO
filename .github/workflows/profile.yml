@@ -4,7 +4,7 @@ on:
     - cron: "17 */12 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [master]
     paths: ["scripts/**", ".github/workflows/profile.yml"]
 permissions:
   contents: write
